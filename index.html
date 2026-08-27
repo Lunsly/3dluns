@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="3D-печать на заказ — каталог моделей MakerWorld и печать по вашим файлам.">
+  <title>PrintLab — 3D-печать на заказ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="#"><span>◈</span> PrintLab</a>
+      <nav>
+        <a href="#catalog">Каталог</a>
+        <a href="#services">Услуги</a>
+        <a href="#order">Заказать</a>
+      </nav>
+      <a class="nav-button" href="#order">Заказать печать</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">● 3D-ПЕЧАТЬ НА ЗАКАЗ</div>
+          <h1>Вещи, которые<br><span>можно напечатать.</span></h1>
+          <p>Выбирай модель из каталога или отправляй свой файл — я напечатаю её на 3D-принтере.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#catalog">Смотреть каталог →</a>
+            <a class="button secondary" href="#order">Хочу заказать</a>
+          </div>
+          <div class="stats">
+            <div><b>01</b><span>Выбираешь модель</span></div>
+            <div><b>02</b><span>Выбираешь цвет</span></div>
+            <div><b>03</b><span>Получаешь готовую вещь</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="printer-icon">🖨️</div>
+          <div class="floating-card top">PLA / PETG<br><small>Разные материалы</small></div>
+          <div class="floating-card bottom">Bambu Lab A1<br><small>Точная печать</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">MAKERWORLD</div>
+            <h2>Рекомендации</h2>
+            <p>Подборка моделей, которые можно добавить в каталог.</p>
+          </div>
+          <input id="search" class="search" type="search" placeholder="Поиск по каталогу…">
+        </div>
+
+        <div class="filters">
+          <button class="filter active" data-filter="all">Все</button>
+          <button class="filter" data-filter="desk">Для стола</button>
+          <button class="filter" data-filter="decor">Декор</button>
+          <button class="filter" data-filter="organizer">Органайзеры</button>
+          <button class="filter" data-filter="phone">Для телефона</button>
+        </div>
+
+        <div id="catalog-grid" class="catalog-grid"></div>
+        <p class="catalog-note">⚠️ Перед продажей распечатки обязательно проверь лицензию конкретной модели на MakerWorld. В каталог добавляй только модели, для которых автор разрешает коммерческое использование.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section dark-section">
+      <div class="container">
+        <div class="eyebrow">ЧТО МОЖНО ЗАКАЗАТЬ</div>
+        <h2>Печатаю то, что тебе нужно</h2>
+        <div class="service-grid">
+          <article class="service"><div>🧩</div><h3>Детали</h3><p>Небольшие полезные детали, крепления и запчасти.</p></article>
+          <article class="service"><div>🗃️</div><h3>Организация</h3><p>Подставки, боксы, держатели и органайзеры.</p></article>
+          <article class="service"><div>🎨</div><h3>Декор</h3><p>Фигурки, украшения и необычные предметы.</p></article>
+          <article class="service"><div>📁</div><h3>Ваш файл</h3><p>Присылай STL или 3MF — оценю возможность печати.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="order" class="section order-section">
+      <div class="container order-box">
+        <div>
+          <div class="eyebrow">ЗАКАЗ</div>
+          <h2>Нашёл модель?</h2>
+          <p>Напиши мне в Telegram название модели, ссылку на MakerWorld и желаемый цвет. Я отвечу по цене и срокам.</p>
+        </div>
+        <a class="button primary large" id="telegram" href="#" onclick="return false;">Telegram →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer">
+      <span>© 2026 PrintLab</span>
+      <span>3D-печать на заказ</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
